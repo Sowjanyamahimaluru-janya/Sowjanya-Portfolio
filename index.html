@@ -274,8 +274,15 @@
             technical skills, certifications and projects.
         </p>
 
-        <a href="resume.pdf" class="btn" download>
+        <!-- CORRECTED RESUME BUTTON -->
+        <a href="resume.pdf"
+           class="btn"
+           target="_blank"
+           rel="noopener noreferrer"
+           download="Sowjanya_Resume.pdf">
+
             Download Resume
+
         </a>
 
     </section>
@@ -302,6 +309,7 @@
 
             <p>
                 <strong>Email:</strong>
+
                 <a href="mailto:sowjanyamahimaluru@gmail.com">
                     sowjanyamahimaluru@gmail.com
                 </a>
@@ -309,19 +317,25 @@
 
             <p>
                 <strong>GitHub:</strong>
+
                 <a href="https://github.com/Sowjanyamahimaluru-janya"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     View My GitHub
+
                 </a>
             </p>
 
             <p>
                 <strong>LinkedIn:</strong>
+
                 <a href="https://www.linkedin.com/in/sowjanya-mahimaluru-b364543a4/"
                    target="_blank"
                    rel="noopener noreferrer">
+
                     View My LinkedIn
+
                 </a>
             </p>
 
@@ -387,6 +401,7 @@
             navLinks.classList.toggle("active");
         });
 
+
         // CLOSE MENU AFTER CLICKING A LINK
         document.querySelectorAll(".nav-links a").forEach(function (link) {
 
@@ -413,7 +428,6 @@
 
                 formMessage.textContent = "Please fill in all fields.";
                 return;
-
             }
 
             const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
